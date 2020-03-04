@@ -1,4 +1,4 @@
-1. run `docker build -t Y2Z/monolith .`
+1. run `docker build -t y2z/monolith .`
 
 2. create a file named `monolith` which contains:
 ```sh
@@ -6,8 +6,8 @@
 docker run --rm \
     -v $(pwd):/data \
     --user $(id --user) \
-    Y2Z/monolith \
-    monolith
+    y2z/monolith \
+    monolith \
     "$@"
 ```
 3. make that file executable and put into your `PATH`
