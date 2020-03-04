@@ -1,4 +1,4 @@
-1. Run `docker build -t y2z/monolith .` to create a Docker image.
+1. Run `docker build -t y2z/monolith .` to create a Docker image
 
 2. Create a file named `monolith` which contains:
 ```sh
@@ -11,5 +11,5 @@ docker run --rm \
     monolith \
     "$@"
 ```
-3. Make the file executable (`chmod +x monolith`) and include it into your `PATH`.
-4. Now you're able to run monolith like this: `monolith -I https://github.com > document.html`.
+3. Make the file executable (`chmod +x monolith`) and include it into your `PATH`
+4. Now you're able to run monolith like this: `monolith -I https://github.com > document.html`
