@@ -3,7 +3,7 @@
 2. create a file named `monolith` which contains:
 ```sh
 #!/bin/sh
-docker run --rm -ti \
+docker run --rm \
     -v $(pwd):/data \
     --user $(id --user) \
     Y2Z/monolith \
