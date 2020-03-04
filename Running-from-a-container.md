@@ -10,5 +10,5 @@ docker run --rm \
     monolith \
     "$@"
 ```
-3. make that file executable and put into your `PATH`
+3. make it executable (`chmod +x`) and put include your `PATH`
 4. then use it like this: `monolith -I https://github.com > document.html`
