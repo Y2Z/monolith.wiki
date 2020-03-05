@@ -12,4 +12,4 @@ docker run --rm \
     "$@"
 ```
 3. Make the file executable (`chmod +x monolith`) and include it into your `PATH`
-4. Now you're able to run containerized build of monolith like this: `monolith -I https://github.com > document.html`
+4. Now you're able to run a containerized build of monolith like this: `monolith -I https://github.com > document.html`
