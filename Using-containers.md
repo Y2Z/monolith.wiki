@@ -5,8 +5,6 @@
 #!/bin/sh
 
 docker run --rm \
-    -v $(pwd):/data \
-    --user $(id --user) \
     y2z/monolith \
     monolith \
     "$@"
